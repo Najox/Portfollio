@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets — Prénom Nom · Portfolio BTS SIO</title>
+  <meta name="description" content="Projets réalisés en entreprise et à l'école pendant le BTS SIO.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ EN-TÊTE / NAVIGATION ============ -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><span class="logo-mark">&gt;_</span> Prénom Nom</a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="epreuves.html">Épreuves</a></li>
+          <li><a href="projets.html" class="active" aria-current="page">Projets</a></li>
+          <li><a href="veille.html">Veille technologique</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ EN-TÊTE DE PAGE ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow"><span class="mono">// projets</span></p>
+        <h1>Mes <span class="accent">projets</span></h1>
+        <p class="page-lead">Les réalisations menées en entreprise et à l'école pendant ma formation. Chaque projet détaille le contexte, les étapes et les compétences mobilisées.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filtrer les projets">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="Entreprise">Entreprise</button>
+          <button class="filter-btn" data-filter="École">École</button>
+          <button class="filter-btn" data-filter="Personnel">Personnel</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Capture du projet 1">
+              <!-- Remplacer par : <img src="assets/img/projet-1.png" alt="..."> -->
+              <span class="mono">projet_01</span>
+            </div>
+            <div class="project-body">
+              <p class="project-context mono">Entreprise</p>
+              <h3>[Titre du projet]</h3>
+              <p>Courte description du projet&nbsp;: contexte, objectif et résultat obtenu.</p>
+              <ul class="tag-list tag-sm"><li>Windows Server</li><li>Active Directory</li></ul>
+              <a href="#" class="org-link">Voir le détail →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Capture du projet 2">
+              <!-- Remplacer par : <img src="assets/img/projet-2.png" alt="..."> -->
+              <span class="mono">projet_02</span>
+            </div>
+            <div class="project-body">
+              <p class="project-context mono">École</p>
+              <h3>[Titre du projet]</h3>
+              <p>Courte description du projet&nbsp;: contexte, objectif et résultat obtenu.</p>
+              <ul class="tag-list tag-sm"><li>Linux</li><li>Apache</li></ul>
+              <a href="#" class="org-link">Voir le détail →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Capture du projet 3">
+              <!-- Remplacer par : <img src="assets/img/projet-3.png" alt="..."> -->
+              <span class="mono">projet_03</span>
+            </div>
+            <div class="project-body">
+              <p class="project-context mono">Entreprise</p>
+              <h3>[Titre du projet]</h3>
+              <p>Courte description du projet&nbsp;: contexte, objectif et résultat obtenu.</p>
+              <ul class="tag-list tag-sm"><li>Cisco</li><li>VLAN</li></ul>
+              <a href="#" class="org-link">Voir le détail →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Capture du projet 4">
+              <!-- Remplacer par : <img src="assets/img/projet-4.png" alt="..."> -->
+              <span class="mono">projet_04</span>
+            </div>
+            <div class="project-body">
+              <p class="project-context mono">École</p>
+              <h3>[Titre du projet]</h3>
+              <p>Courte description du projet&nbsp;: contexte, objectif et résultat obtenu.</p>
+              <ul class="tag-list tag-sm"><li>Proxmox</li><li>Virtualisation</li></ul>
+              <a href="#" class="org-link">Voir le détail →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Capture du projet 5">
+              <!-- Remplacer par : <img src="assets/img/projet-5.png" alt="..."> -->
+              <span class="mono">projet_05</span>
+            </div>
+            <div class="project-body">
+              <p class="project-context mono">Entreprise</p>
+              <h3>[Titre du projet]</h3>
+              <p>Courte description du projet&nbsp;: contexte, objectif et résultat obtenu.</p>
+              <ul class="tag-list tag-sm"><li>GLPI</li><li>Support</li></ul>
+              <a href="#" class="org-link">Voir le détail →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Capture du projet 6">
+              <!-- Remplacer par : <img src="assets/img/projet-6.png" alt="..."> -->
+              <span class="mono">projet_06</span>
+            </div>
+            <div class="project-body">
+              <p class="project-context mono">Personnel</p>
+              <h3>[Titre du projet]</h3>
+              <p>Courte description du projet&nbsp;: contexte, objectif et résultat obtenu.</p>
+              <ul class="tag-list tag-sm"><li>Pare-feu</li><li>Sécurité</li></ul>
+              <a href="#" class="org-link">Voir le détail →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo"><span class="logo-mark">&gt;_</span> Prénom Nom</p>
+        <p class="footer-sub">Portfolio réalisé dans le cadre du BTS SIO — épreuve E5.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="mailto:prenom.nom@email.fr">prenom.nom@email.fr</a></li>
+        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Prénom Nom</p>
+      <a href="#" class="mono">↑ haut de page</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

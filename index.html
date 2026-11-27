@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talaba Johan — Portfolio BTS SIO</title>
+  <meta name="description" content="Portfolio de Johan Talaba, étudiant en BTS SIO option SISR.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ EN-TÊTE / NAVIGATION ============ -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><span class="logo-mark">&gt;_</span>Johan Talaba</a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="epreuves.html">Épreuves</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="veille.html">Veille Technologique</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO : PRÉSENTATION DU CANDIDAT ============ -->
+    <section class="hero" id="candidat">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="mono">// Candidat</span> BTS SIO · Session 2027</p>
+          <h1>Johan <span class="accent">Talaba</span></h1>
+          <p class="hero-role">Étudiant en BTS SIO option <strong>SISR</strong> en alternance</p>
+          <p class="hero-lead">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Présentez-vous ici en quelques phrases :
+            votre parcours, ce qui vous a amené à l'informatique, vos centres d'intérêt et votre projet professionnel.
+          </p>
+          <div class="hero-actions">
+            <a href="assets/docs/cv.pdf" class="btn btn-primary" download>Télécharger mon CV</a>
+            <a href="#cv" class="btn btn-ghost">Voir mon parcours</a>
+          </div>
+          <ul class="hero-facts">
+            <li><span class="mono">Âge</span>25 Ans</li>
+            <li><span class="mono">Ville</span> Bobigny, France</li>
+            <li><span class="mono">Objectif</span> Projet pro après le BTS</li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <!-- Remplacer par : <img src="assets/img/photo.jpg" alt="Photo de Prénom Nom"> -->
+          <div class="photo-placeholder" role="img" aria-label="Emplacement de la photo du candidat">
+            <span>Photo</span>
+          </div>
+          <div class="terminal-card" aria-hidden="true">
+            <p><span class="t-prompt">$</span> whoami</p>
+            <p class="t-out">Johan.Talaba</p>
+            <p><span class="t-prompt">$</span> cat option.txt</p>
+            <p class="t-out">SISR</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÉSENTATION DU BTS SIO ============ -->
+    <section class="section" id="bts">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-num mono">01</p>
+          <div>
+            <h2>Le BTS SIO</h2>
+            <p class="section-sub">Services Informatiques aux Organisations</p>
+          </div>
+        </header>
+
+        <div class="bts-intro">
+          <p>
+            Le BTS SIO est un diplôme de niveau Bac+2 (niveau 5) préparé en deux ans. Il forme des techniciens
+            capables de répondre aux besoins informatiques des organisations : support aux utilisateurs,
+            mise à disposition de services, gestion du patrimoine informatique et cybersécurité.
+            Après une première année commune, je me suis spécialisé dans l'option SISR.
+          </p>
+        </div>
+
+        <article class="option-card option-single">
+          <div class="option-head">
+            <p class="option-tag mono">mon option</p>
+            <h3>SISR</h3>
+            <p class="option-full">Solutions d'Infrastructure, Systèmes et Réseaux</p>
+          </div>
+          <ul>
+            <li>Installation et administration de serveurs (Windows, Linux)</li>
+            <li>Conception et maintenance des réseaux</li>
+            <li>Sécurisation des infrastructures</li>
+            <li>Virtualisation et services d'annuaire</li>
+            <li>Maintenance et support technique</li>
+            <li>Support et assistance aux utilisateurs</li>
+          </ul>
+        </article>
+
+        <p class="note">
+          <span class="mono">// Mon choix</span> J'ai choisi l'option <strong>SISR</strong> parce que… (à compléter)
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ RÔLE DANS L'ENTREPRISE ============ -->
+    <section class="section section-alt" id="role">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-num mono">02</p>
+          <div>
+            <h2>Mon rôle chez l'OPCEP</h2>
+            <p class="section-sub">Poste : <strong>Technicien Informatique</strong> · [Alternance / Stage] depuis Septembre 2025</p>
+          </div>
+        </header>
+
+        <div class="role-grid">
+          <div class="role-text">
+            <p>
+              Actuellement, je suis en alternance au sein de l'OPCEP en tant que Technicien Informatique au service
+              de la DOSI (Direction des Systèmes d'Information). Mon rôle consiste à assurer le support aux utilisateurs, 
+              la maintenance et la gestion des infrastructures informatiques, ainsi qu'à participer à des projets de déploiement 
+              et d'amélioration des systèmes.
+            </p>
+            <dl class="role-meta">
+              <div><dt>Service</dt><dd>DOSI - (Direction des Systèmes d'Information)</dd></div>
+              <div><dt>Tuteur</dt><dd>Michael Prevost, Technicien Informatique</dd></div>
+              <div><dt>Rythme</dt><dd>1 Semaine école | 1 Semaine entreprise</dd></div>
+            </dl>
+          </div>
+
+          <ul class="mission-list">
+            <li>
+              <span class="mission-icon mono">01</span>
+              <div><h3>Support Utilisateur</h3><p>Assurer le support technique aux utilisateurs et résoudre 
+                                                  leurs problèmes informatiques à distance ou sur place.</p></div>
+            </li>
+            <li>
+              <span class="mission-icon mono">02</span>
+              <div><h3>Maintenance du matériel</h3><p>Assurer la maintenance et la gestion du matériel informatique.</p></div>
+            </li>
+            <li>
+              <span class="mission-icon mono">03</span>
+              <div><h3>Inventaire</h3><p>Effectuer l'inventaire du matériel informatique.</p></div>
+            </li>
+            <li>
+              <span class="mission-icon mono">04</span>
+              <div><h3>Déplacements sur site externe</h3><p>Se déplacer sur les sites externes pour assurer 
+                                                            le support technique et la maintenance ou déménager du matériel.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CV ============ -->
+    <section class="section" id="cv">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-num mono">03</p>
+          <div>
+            <h2>Curriculum vitæ</h2>
+            <p class="section-sub">Formation, expériences et compétences</p>
+          </div>
+          <a href="assets/docs/cv.pdf" class="btn btn-primary btn-sm head-btn" download>CV en PDF</a>
+        </header>
+
+        <div class="cv-grid">
+          <div class="cv-col">
+            <h3 class="cv-title">Formation</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-date mono">2025 — 2027</span>
+                <h4>BTS SIO option SISR</h4>
+                <p>Schola Nova, Paris</p>
+              </li>
+              <li>
+                <span class="tl-date mono">2019 </span>
+                <h4>Baccalauréat STI2D SIN</h4>
+                <p>Lycée Lucie Aubrac, Pantin</p>
+              </li>
+            </ol>
+
+            <h3 class="cv-title">Expériences</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-date mono">2025 — Auj.</span>
+                <h4>Technicien Informatique — OPCO EP</h4>
+                <p>Alternance · courte description</p>
+              </li>
+              <li>
+                <span class="tl-date mono">20XX</span>
+                <h4>[Job / stage précédent]</h4>
+                <p>Courte description</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="cv-col">
+            <h3 class="cv-title">Compétences techniques</h3>
+            <ul class="tag-list">
+              <li>Windows Server</li><li>Linux</li><li>Active Directory</li><li>Réseaux TCP/IP</li>
+              <li>Cisco</li><li>Virtualisation</li><li>SQL</li><li>HTML / CSS</li>
+              <li>PHP</li><li>Python</li><li>Git</li><li>GLPI</li>
+            </ul>
+
+            <h3 class="cv-title">Langues</h3>
+            <ul class="lang-list">
+              <li><span>Français</span><span class="level">Langue maternelle</span></li>
+              <li><span>Anglais</span><span class="level">C1</span></li>
+            </ul>
+
+            <h3 class="cv-title">Savoir-être</h3>
+            <ul class="tag-list tag-soft">
+              <li>Autonomie</li><li>Rigueur</li><li>Travail en équipe</li><li>Curiosité</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ENTREPRISE & ÉCOLE ============ -->
+    <section class="section section-alt" id="structures">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-num mono">04</p>
+          <div>
+            <h2>Entreprise &amp; école</h2>
+            <p class="section-sub">Les deux structures qui encadrent ma formation</p>
+          </div>
+        </header>
+
+        <div class="org-grid">
+          <!-- Entreprise -->
+          <article class="org-card" id="entreprise">
+            <div class="org-top">
+              <!-- Remplacer par : <img src="assets/img/logo-entreprise.png" alt="Logo de l'entreprise"> -->
+              <div class="logo-placeholder">Logo</div>
+              <div>
+                <p class="org-kind mono">entreprise</p>
+                <h3>OPCO EP - Opérateur de compétences des entreprises de proximité</h3>
+              </div>
+            </div>
+            <p>
+              Opérateur de compétences majeur, l'Opco EP accompagne la formation professionnelle et l'alternance 
+              pour les entreprises de proximité. Sa direction des systèmes d'information pilote la transformation 
+              numérique de l'organisme afin de fluidifier les services en ligne, sécuriser les données et offrir 
+              des outils de gestion innovants aux millions de salariés et d'entreprises adhérentes.
+            </p>
+            <dl class="org-facts">
+              <div><dt>Secteur</dt><dd>Artisanat, professions libérales et services de proximité</dd></div>
+              <div><dt>Effectif</dt><dd>1 113 salariés (collaborateurs internes)</dd></div>
+              <div><dt>Localisation</dt><dd>Paris</dd></div>
+              <div><dt>Création</dt><dd>2019</dd></div>
+            </dl>
+            <a href="https://www.opcoep.fr/" class="org-link" target="_blank" rel="noopener">Site de l'entreprise →</a>
+          </article>
+
+          <!-- École -->
+          <article class="org-card" id="ecole">
+            <div class="org-top">
+              <!-- Remplacer par : <img src="assets/img/logo-ecole.png" alt="Logo de l'école"> -->
+              <div class="logo-placeholder">Logo</div>
+              <div>
+                <p class="org-kind mono">école</p>
+                <h3>Schola Nova</h3>
+              </div>
+            </div>
+            <p>
+              Schola Nova est un centre de formation professionnelle qui propose des formations au sein d'une structure 
+              innovante et moderne. L'établissement accompagne les apprenants dans leur parcours professionnel en offrant 
+              des formations de qualité en alternance.
+            </p>
+            <dl class="org-facts">
+              <div><dt>Type</dt><dd>CFA</dd></div>
+              <div><dt>Formations</dt><dd>BTS SIO</dd></div>
+              <div><dt>Localisation</dt><dd>Paris</dd></div>
+              <div><dt>Rythme</dt><dd>1 Semaine école 
+                                      1 Semaine entreprise </dd></div>
+            </dl>
+            <a href="https://scholanova-group.org/" class="org-link" target="_blank" rel="noopener">Site de l'école →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo"><span class="logo-mark">&gt;_</span> Johan Talaba</p>
+        <p class="footer-sub">Portfolio réalisé dans le cadre du BTS SIO — épreuve E5.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="mailto:talaba.johan121@gmail.com">talaba.johan121@gmail.com</a></li>
+        <li><a href="https://github.com/Najox" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Johan Talaba</p>
+      <a href="#candidat" class="mono">↑ haut de page</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
