@@ -105,12 +105,20 @@
           </div>
         </header>
         <div class="role-text">
-          <p>[Décrire ici le déroulement concret du projet : ce que j'ai fait, comment, et les difficultés rencontrées.]</p>
+          <p>Pour relever les informations de chaque équipement (code-barre, numéro de série, etc.), j'ai utilisé une douchette afin de scanner directement les étiquettes. Les données scannées étaient saisies dans un fichier Excel, en indiquant pour chaque élément l'étage, le bureau et le type de matériel.</p>
+          <p>Certains équipements posaient problème : leur code-barre était manquant ou leur numéro de série effacé. Pour les codes-barres manquants, j'ai collé de nouvelles étiquettes, puis je les ai enregistrées dans le logiciel Isilog afin que l'inventaire corresponde au matériel réel.</p>
+          <p>Pour les numéros de série effacés, je me suis également appuyé sur Isilog en recherchant le matériel autrement : lorsque le code-barre n'était pas disponible, je passais par le numéro de série, et inversement.</p>
         </div>
         <div class="project-grid" style="margin-top: 32px;">
           <!-- Remplacer par : <img src="assets/img/..." alt="..."> -->
-          <div class="project-thumb" role="img" aria-label="Emplacement d'une capture"><span class="mono">capture_1</span></div>
-          <div class="project-thumb" role="img" aria-label="Emplacement d'une capture"><span class="mono">capture_2</span></div>
+          <figure class="capture-fig">
+            <img src="assets/img/projet-1.png" alt="Extrait du fichier Excel d'inventaire : code-barre, numéro de série, étage-bureau et commentaires" class="capture" loading="lazy" style="object-position: top left;">
+            <figcaption>Inventaire du matériel sur Excel</figcaption>
+          </figure>
+          <figure class="capture-fig">
+            <img src="assets/img/inventaire-isilog.png" alt="Fiche matériel dans Isilog : description, identification (code-barre, numéro de série) et affectation" class="capture" loading="lazy">
+            <figcaption>Recherche de matériel sur Isilog</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -126,9 +134,9 @@
           </div>
         </header>
         <ul class="mission-list">
-          <li><span class="mission-icon mono">01</span><div><h3>Résultats</h3><p>[Ce que le projet a permis d'obtenir.]</p></div></li>
-          <li><span class="mission-icon mono">02</span><div><h3>Difficultés</h3><p>[Les problèmes rencontrés et comment je les ai résolus.]</p></div></li>
-          <li><span class="mission-icon mono">03</span><div><h3>Ce que j'ai appris</h3><p>[Les compétences acquises ou renforcées.]</p></div></li>
+          <li><span class="mission-icon mono">01</span><div><h3>Résultats</h3><p>Un inventaire à jour, fidèle au matériel réellement présent sur le site.</p></div></li>
+          <li><span class="mission-icon mono">02</span><div><h3>Difficultés</h3><p>Codes-barres manquants et numéros de série effacés : ajout de nouvelles étiquettes enregistrées dans Isilog, et recherche du matériel par l'autre identifiant disponible.</p></div></li>
+          <li><span class="mission-icon mono">03</span><div><h3>Ce que j'ai appris</h3><p>L'importance de tenir l'inventaire à jour en continu : reporter sans attendre chaque modification ou erreur constatée, pour éviter de se retrouver avec du matériel mal identifié.</p></div></li>
         </ul>
       </div>
     </section>

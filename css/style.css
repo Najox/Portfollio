@@ -289,6 +289,26 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .org-facts dd { margin: .15em 0 0; font-weight: 500; }
 .org-link { margin-top: auto; color: var(--accent); font-weight: 600; text-decoration: none; }
 .org-link:hover { text-decoration: underline; }
+/* Captures cliquables + agrandissement */
+.capture {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: var(--radius); border: 1px solid var(--line);
+  cursor: zoom-in; transition: border-color .15s ease;
+}
+.capture:hover, .capture:focus-visible { border-color: var(--accent); outline: none; }
+.capture-fig { margin: 0; }
+.capture-fig figcaption { margin-top: 10px; text-align: center; font-size: .92rem; color: var(--ink-soft); }
+.lightbox {
+  position: fixed; inset: 0; z-index: 1000; display: none;
+  place-items: center; padding: 24px;
+  background: rgba(10, 8, 20, .9); cursor: zoom-out;
+}
+.lightbox.open { display: grid; }
+.lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; }
+.lightbox-close {
+  position: absolute; top: 16px; right: 20px;
+  background: none; border: 0; color: #fff; font-size: 2rem; line-height: 1; cursor: pointer;
+}
 .project-links { margin-top: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; }
 .project-links .org-link { margin-top: 0; }
 @media (max-width: 760px) { .org-grid { grid-template-columns: 1fr; } .org-card { padding: 24px; } }
