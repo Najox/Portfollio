@@ -264,13 +264,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 32px; display: flex; flex-direction: column;
 }
-.org-top { display: flex; align-items: center; gap: 18px; margin-bottom: 22px; }
-.logo-placeholder, .org-top img {
-  flex: none; width: 64px; height: 64px; border-radius: 12px; object-fit: contain;
-}
+.org-top { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; margin-bottom: 22px; }
 .logo-placeholder {
+  flex: none; width: 64px; height: 64px; border-radius: 12px;
   display: grid; place-items: center; background: var(--bg-alt); border: 1px dashed var(--line);
   color: var(--ink-mute); font-family: var(--font-mono); font-size: .75rem;
+}
+/* Logos sur fond blanc pour rester lisibles sur le thème sombre */
+.org-top img {
+  flex: none; height: 64px; width: auto; max-width: 100%; object-fit: contain;
+  background: #fff; padding: 10px 16px; border-radius: 12px; box-sizing: border-box;
 }
 .org-kind { color: var(--accent); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 .2em; }
 .org-card h3 { font-size: 1.5rem; }
@@ -336,7 +339,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .filter-btn:hover { color: var(--ink); border-color: var(--ink-mute); }
 .filter-btn.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .project-card {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -370,6 +373,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .veille-meta { display: flex; flex-direction: column; gap: 4px; color: var(--ink-mute); }
 .veille-meta span:first-child { color: var(--accent); }
+.veille-source { display: flex; align-items: center; gap: 8px; }
+.veille-source img { flex: none; width: 22px; height: 22px; border-radius: 5px; }
 .veille-item h3 { font-size: 1.1rem; margin-bottom: .35em; }
 .veille-item h3 a { text-decoration: none; }
 .veille-item h3 a:hover { color: var(--accent); }
