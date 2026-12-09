@@ -245,6 +245,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .tl-date { color: var(--accent); }
 .timeline h4 { font-size: 1.1rem; margin: .2em 0 .2em; }
 .timeline p { margin: 0; color: var(--ink-soft); font-size: .95rem; }
+.timeline .tl-tasks { margin: .4em 0 0; padding: 0; list-style: none; }
+.timeline .tl-tasks li { padding: 0 0 .3em 1.1em; font-size: .95rem; color: var(--ink-soft); }
+.timeline .tl-tasks li::before {
+  content: "›"; position: absolute; left: 0; top: 0; width: auto; height: auto;
+  background: none; border: 0; border-radius: 0; color: var(--accent);
+}
 
 .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag-list li {
@@ -283,6 +289,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .org-facts dd { margin: .15em 0 0; font-weight: 500; }
 .org-link { margin-top: auto; color: var(--accent); font-weight: 600; text-decoration: none; }
 .org-link:hover { text-decoration: underline; }
+.project-links { margin-top: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; }
+.project-links .org-link { margin-top: 0; }
 @media (max-width: 760px) { .org-grid { grid-template-columns: 1fr; } .org-card { padding: 24px; } }
 
 /* ---------- Pied de page ---------- */
