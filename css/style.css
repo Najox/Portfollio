@@ -389,6 +389,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .project-body > p:not(.project-context) { color: var(--ink-soft); font-size: .95rem; }
 .project-body .tag-list { margin-bottom: 18px; }
 .tag-sm li { font-size: .78rem; padding: .3em .75em; }
+.credits { margin: 32px 0 0; font-size: .8rem; color: var(--ink-mute); }
+.credits a { color: inherit; }
+.credits a:hover { color: var(--accent); }
 @media (max-width: 960px) { .project-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .project-grid { grid-template-columns: 1fr; } }
 
@@ -429,4 +432,56 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- Organigramme de l'équipe ---------- */
+.team-intro { max-width: 720px; color: var(--ink-soft); margin: 0 0 40px; }
+.orgchart { --org-gap: 28px; text-align: center; }
+.org-lead { position: relative; padding-bottom: var(--org-gap); }
+.org-lead::after {
+  content: ""; position: absolute; left: 50%; bottom: 0; width: 2px; height: var(--org-gap);
+  background: var(--line); transform: translateX(-1px);
+}
+.org-node {
+  display: inline-flex; flex-direction: column; align-items: center; gap: 4px;
+  min-width: 150px; padding: 14px 18px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.org-name { font-weight: 600; }
+.org-role { font-size: .75rem; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.org-node-lead { border-color: var(--accent); }
+.org-node-me { border-color: var(--accent); background: var(--accent-soft); }
+.org-children { display: flex; justify-content: center; list-style: none; margin: 0; padding: 0; }
+.org-children > li { position: relative; flex: 1; padding: var(--org-gap) 6px 0; }
+/* Traits : une demi-ligne horizontale de chaque côté + un trait vertical vers la carte */
+.org-children > li::before,
+.org-children > li::after {
+  content: ""; position: absolute; top: 0; width: 50%; height: var(--org-gap);
+  border-top: 2px solid var(--line);
+}
+.org-children > li::before { right: 50%; }
+.org-children > li::after { left: 50%; border-left: 2px solid var(--line); margin-left: -1px; }
+.org-children > li:first-child::before,
+.org-children > li:last-child::after { border: 0; }
+.org-children > li:last-child::before { border-right: 2px solid var(--line); border-top-right-radius: 10px; margin-right: -1px; }
+.org-children > li:first-child::after { border-top-left-radius: 10px; }
+.org-children .org-node { width: 100%; min-width: 0; }
+/* Petits écrans : liste verticale reliée par un trait à gauche */
+@media (max-width: 900px) {
+  .orgchart { text-align: left; }
+  .org-lead { padding-bottom: 0; }
+  .org-lead::after { display: none; }
+  .org-children {
+    flex-direction: column; margin-left: 24px; padding-top: 12px;
+    border-left: 2px solid var(--line);
+  }
+  .org-children > li { padding: 12px 0 0 24px; }
+  .org-children > li::before,
+  .org-children > li:first-child::before,
+  .org-children > li:last-child::before {
+    right: auto; left: 0; top: calc(50% + 6px); width: 24px; height: 0;
+    border: 0; border-top: 2px solid var(--line); border-radius: 0; margin: 0;
+  }
+  .org-children > li::after { display: none; }
+  .org-children .org-node { align-items: flex-start; }
 }
